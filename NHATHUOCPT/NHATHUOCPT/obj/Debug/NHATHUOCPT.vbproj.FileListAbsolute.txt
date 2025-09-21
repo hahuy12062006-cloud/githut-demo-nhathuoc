@@ -1,0 +1,17 @@
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\bin\Debug\NHATHUOCPT.exe.config
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\bin\Debug\NHATHUOCPT.exe
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\bin\Debug\NHATHUOCPT.pdb
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\bin\Debug\NHATHUOCPT.xml
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.frmDangNhap.resources
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.frmMain.resources
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.Resources.resources
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.vbproj.GenerateResource.Cache
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.exe
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.xml
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.pdb
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.frmBanHang.resources
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.frmTimThuoc.resources
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.vbprojResolveAssemblyReference.cache
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.frmNhapHang.resources
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.frmTimThuocNhap.resources
+C:\NhaThuoc\NHATHUOCPT\NHATHUOCPT\obj\Debug\NHATHUOCPT.frmXemHoaDonDaNhap.resources
